@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/sample/">
+    <Project Path="sample/ApiStack.Sample.Console/ApiStack.Sample.Console.csproj" />
+    <Project Path="sample/ApiStack.Sample.WebApi/ApiStack.Sample.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/ApiStack.Abstractions/ApiStack.Abstractions.csproj" />
+    <Project Path="src/ApiStack.Core/ApiStack.Core.csproj" />
+    <Project Path="src/ApiStack.Providers.AmazonSP/ApiStack.Providers.AmazonSP.csproj" />
+    <Project Path="src/ApiStack.Providers.Gemini/ApiStack.Providers.Gemini.csproj" />
+    <Project Path="src/ApiStack.Providers.Groq/ApiStack.Providers.Groq.csproj" />
+    <Project Path="src/ApiStack.Providers.OpenAI/ApiStack.Providers.OpenAI.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/ApiStack.Tests.Core/ApiStack.Tests.Core.csproj" />
+    <Project Path="test/ApiStack.Tests.Integration/ApiStack.Tests.Integration.csproj" />
+    <Project Path="test/ApiStack.Tests.Providers/ApiStack.Tests.Providers.csproj" />
+  </Folder>
+</Solution>

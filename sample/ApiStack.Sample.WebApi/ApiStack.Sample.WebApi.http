@@ -1,0 +1,6 @@
+@ApiStack.Sample.WebApi_HostAddress = http://localhost:5248
+
+GET {{ApiStack.Sample.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

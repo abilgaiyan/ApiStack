@@ -13,6 +13,9 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\ApiStack.Core\ApiStack.Core.csproj" />
     <ProjectReference Include="..\..\src\ApiStack.Providers.OpenAI\ApiStack.Providers.OpenAI.csproj" />
+    <ProjectReference Include="..\..\src\ApiStack.Providers.Gemini\ApiStack.Providers.Gemini.csproj" />
+    <ProjectReference Include="..\..\src\ApiStack.Providers.Groq\ApiStack.Providers.Groq.csproj" />
+    <ProjectReference Include="..\..\src\ApiStack.Providers.AmazonSP\ApiStack.Providers.AmazonSP.csproj" />
   </ItemGroup>
 
 </Project>

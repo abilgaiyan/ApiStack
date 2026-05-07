@@ -122,7 +122,8 @@ graph LR
 
     RP --> EXT[External APIs]
 
-
+```
+---
 
 ## Getting Started
 
